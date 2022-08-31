@@ -7,7 +7,7 @@
   "scripts": {
     "serve": "nodemon index.ts",
     "tsc": "tsc",
-    "start": "node dist/index.js",
+    "start": "node init && node dist/index.js",
     "git:remove": "rm -rf .git",
     "deploy": " git add . && git commit -m Heroku && git push heroku master ",
     "postinstall": "tsc"

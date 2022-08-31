@@ -2,16 +2,16 @@
   "name": "@scaffold-eth/next-ts",
   "version": "0.1.0",
   "scripts": {
-    "dev": "next dev",
+    "dev": "node init && next dev",
     "contracts:build": "yarn shx rm -rf './contracts/contract-types' && yarn shx mkdir -p ./contracts/contract-types &&  yarn shx cp -r '../foundry-ts/generated/contract-types' './contracts'",
-    "build": "next build",
-    "start": "next start",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "vercel:deploy-old": "vercel deploy",
     "vercel:deploy": "vercel build && vercel deploy --prebuilt",
     "vercel": "vercel",
-    "build:DEC": "yarn shx cp -rf components/DebugContract build-DEC && yarn build:tailwind",
-    "build:tailwind": "postcss styles/globals.scss -o build-DEC/styles/index.css"
+    "build:DEC": "node init && yarn shx cp -rf components/DebugContract build-DEC && yarn build:tailwind",
+    "build:tailwind": "node init && postcss styles/globals.scss -o build-DEC/styles/index.css"
   },
   "dependencies": {
     "@erc725/erc725.js": "^0.14.4",
